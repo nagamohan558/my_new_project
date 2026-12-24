@@ -1,0 +1,12 @@
+Run this command:
+git remote set-url origin https://github.com/nagamohan558/practice.git
+
+
+Step 2: Verify the remote URL
+git remote -v
+
+
+Expected output:
+origin  https://github.com/nagamohan558/practice.git (fetch)
+origin  https://github.com/nagamohan558/practice.git (push)
+
